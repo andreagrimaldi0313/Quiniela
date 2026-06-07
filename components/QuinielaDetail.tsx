@@ -1,7 +1,7 @@
 'use client'
 import { useState, useEffect } from 'react'
 import { useRouter } from 'next/navigation'
-import { agregarVaticinioEsposo, guardarPremio } from '@/lib/supabase'
+import { agregarVaticinioEsposo, guardarPremio } from '@/lib/actions'
 import { getUsuario } from '@/lib/usuario'
 import type { Quiniela } from '@/lib/types'
 

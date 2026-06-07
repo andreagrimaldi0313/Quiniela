@@ -2,7 +2,7 @@
 import { useState, useEffect } from 'react'
 import { useRouter } from 'next/navigation'
 import Link from 'next/link'
-import { crearQuiniela } from '@/lib/supabase'
+import { crearQuiniela } from '@/lib/actions'
 import { getUsuario } from '@/lib/usuario'
 
 export default function NuevaPage() {

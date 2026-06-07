@@ -1,4 +1,4 @@
-import { getQuiniela } from '@/lib/supabase'
+import { getQuiniela } from '@/lib/data'
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
 import QuinielaDetail from '@/components/QuinielaDetail'

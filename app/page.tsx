@@ -1,4 +1,4 @@
-import { getQuinielas } from '@/lib/supabase'
+import { getQuinielas } from '@/lib/data'
 import QuinielaCard from '@/components/QuinielaCard'
 import Header from '@/components/Header'
 
